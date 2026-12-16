@@ -1,6 +1,6 @@
 # 📊 Construction Expense Visualizer
 
-Hi! I'm **Divyan Choudhary**, a B.Tech CSE student with a keen interest in **data science, data analysis, and visualization**.  
+Hi! I'm **Dheeraj**, a B.Tech CSE student with a keen interest in **data science, data analysis, and visualization**.  
 This is one of my early projects where I built an interactive dashboard using Jupyter Notebook to track and analyze construction expenses for two projects — 🏠 House and 🏢 Studio.
 
 ---
@@ -51,5 +51,5 @@ It's a simple start, but it helped me apply my learning in a real-world context.
 
 ---
 
-> Built with curiosity by **Divyan Choudhary**  
+> Built with curiosity by **Dheeraj**  
 
